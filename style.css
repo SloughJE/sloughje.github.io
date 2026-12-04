@@ -180,6 +180,13 @@ img { display: block; max-width: 100%; height: auto; }
 .education-list span { color: var(--muted); margin-top: .18rem; }
 .education-list .education-note { font-size: .85rem; }
 .services-note { border-left: 3px solid var(--teal); padding-left: clamp(1rem,2.5vw,1.8rem); }
+.services-note p {
+  max-width: 80ch;
+}
+
+.services-note li {
+  margin-bottom: .35rem;
+}
 @media (max-width: 680px) {
   .hero { padding: 1.25rem; }
   .hero h1 { font-size: clamp(1.95rem, 7vw, 3rem); }
