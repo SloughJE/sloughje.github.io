@@ -125,6 +125,10 @@ img { display: block; max-width: 100%; height: auto; }
 .about-layout,.contact-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: clamp(1.5rem,5vw,4rem); align-items: start; }
 .about-layout { grid-template-columns: minmax(0, 275px) minmax(0, 76ch); gap: clamp(1.5rem, 4vw, 3.5rem); }
 .about-photo img { width: min(100%, 190px); border-radius: .4rem; margin-bottom: 1rem; }
+.profile-name {
+  font-size: 1.25rem;
+  margin-bottom: .4rem;
+}
 .about-photo p { font-size: .95rem; color: var(--muted); margin-bottom: .4rem; }
 .about-photo a { font-size: .95rem; }
 .biography { font-size: 1.03rem; }
