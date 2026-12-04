@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Portfolio | JS Data Science Services</title>
+<meta content="Selected professional and independent projects in machine learning, public health, visualization and analytical applications." name="description"/>
+<link href="/style.css" rel="stylesheet"/>
+<script defer="" src="/script.js"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-LE9LKYQRHE"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LE9LKYQRHE');
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<nav aria-label="Main navigation" class="nav wrap">
+<a class="brand" href="/">JS Data Science Services</a>
+<button aria-controls="nav-links" aria-expanded="false" class="menu-toggle" type="button">Menu <span aria-hidden="true">☰</span></button>
+<div class="nav-links" id="nav-links"><a href="/">Home</a><a href="/services/">Capabilities</a><a aria-current="page" href="/portfolio/">Portfolio</a><a href="/about/">About</a><a href="/contact/">Contact</a></div>
+</nav>
+</header>
+<main class="wrap portfolio-page" id="main"><header class="page-intro"><h1>Portfolio</h1><div class="prose"><p>Examples of my professional and independent work in machine learning, data visualization and public health. Code and additional projects are available on <a href="https://github.com/SloughJE" rel="noopener noreferrer" target="_blank">GitHub</a>.</p></div></header><div class="projects"><article class="project" id="outbreak"><div class="project-copy">
+<h2>Outbreak!</h2>
+<p>The purpose of Outbreak! is to automatically identify weekly "Potential Outbreaks" and "Ongoing Potential Outbreaks" of Nationally Notifiable Diseases in the US using AWS cloud services.
+                  <br/>All steps in this project are fully automated, covering everything from data retrieval and model retraining to the visualization of results.
+                  <br/>The application employs several AWS services: Lambda for pulling new data from the CDC NNDSS API and initiating model retraining, SageMaker for training, deploying, and making predictions with the DeepAR model, S3 for data storage, Athena for data querying, CloudWatch for monitoring, and IAM for managing secure access. Results are displayed through a Plotly Dash interface hosted on an EC2 server.  
+                </p>
+<ul class="project-links">
+<li><a href="https://outbreak-tracker.com/" rel="noopener noreferrer" target="_blank">Outbreak Website</a></li>
+</ul></div><div class="project-media"><a aria-label="Open project demonstration in new tab" href="/assets/outbreak-screengrab.gif" rel="noopener noreferrer" target="_blank"><img alt="Outbreak Thumbnail" class="project-outbreak" decoding="async" loading="lazy" src="/assets/outbreak-screengrab.gif"/></a></div></article><article class="project" id="unhealth"><div class="project-copy">
+<h2>The UnHealth Dashboard with A.I. Patient Analysis</h2>
+<p>An interactive county-focused public health dashboard integrating CDC PLACES data, BEA and BLS economic data and synthetic patient data. 
+                    The dashboard presents the UnHealth Score, a summary statistic that aggregates data from multiple health indicators, facilitating direct comparisons between counties.
+                    <br/>The A.I. Patient Analysis explores simulated individual patient data using an AI-generated patient summary which integrates patient history, current health status, local health metrics and the UnHealth Score.
+                </p>
+<ul class="project-links">
+<li><a href="https://unhealth-dashboard-6d75504325c4.herokuapp.com" rel="noopener noreferrer" target="_blank">Live App deployed on Heroku</a></li>
+<li><a href="https://github.com/SloughJE/UnHealth_Dashboard" rel="noopener noreferrer" target="_blank">GitHub Repository</a></li>
+</ul></div><div class="project-media"><a aria-label="Open project demonstration in new tab" href="/assets/UnHealth-Dash-short.gif" rel="noopener noreferrer" target="_blank"><img alt="data viz" class="dataviz-solutions" decoding="async" loading="lazy" src="/assets/UnHealth-Dash-short.gif"/></a></div></article><article class="project" id="nasa"><div class="project-copy">
+<h2>NASA ATD-2 Machine Learning for Predicting Aircraft Landing Times</h2>
+<p>This project, in collaboration with researchers at NASA, involved developing machine learning models to improve the accuracy of intra-flight aircraft landing time predictions. The model used features calculated in real-time from readily available data for airborne flights and led to significant improvements in prediction accuracy.</p>
+<ul class="project-links">
+<li><a href="https://ntrs.nasa.gov/api/citations/20210017594/downloads/20210017594_Wesely_Aviation2021_paper.pdf" rel="noopener noreferrer" target="_blank">Research Paper</a></li>
+<li><a href="https://ntrs.nasa.gov/citations/20210017594" rel="noopener noreferrer" target="_blank">NASA Technical Reports Server</a></li>
+</ul></div><div class="project-media"><a aria-label="Open project demonstration in new tab" href="/assets/nasa_chart.gif" rel="noopener noreferrer" target="_blank"><img alt="NASA Waterfall Chart" decoding="async" loading="lazy" src="/assets/nasa_chart.gif"/></a></div></article><article class="project" id="how-we-die"><div class="project-copy">
+<h2>How We Die</h2>
+<p>An interactive data visualization exploring how causes of death in the United States change by age, sex, and time period (1999–2024).
+                  <br/>The project uses CDC/NCHS NVSS mortality data (ICD-10 underlying cause of death) and CDC WONDER population estimates to show three complementary views: share of deaths, yearly deaths, and mortality rates.
+                  <br/>The site includes two paired sections: broad cause patterns (stacked area charts) and a drill-down view that lets you explore detailed subcategories within each broad cause, with interactive filtering, tooltips, and zooming.
+                </p>
+<ul class="project-links">
+<li><a href="https://www.jsdatascience.com/how-we-die/" rel="noopener noreferrer" target="_blank">Project Page</a></li>
+</ul></div><div class="project-media"><a aria-label="Open project demonstration in new tab" href="/assets/how-we-die.gif" rel="noopener noreferrer" target="_blank"><img alt="How We Die Thumbnail" class="dataviz-solutions" decoding="async" loading="lazy" src="/assets/how-we-die.gif"/></a></div></article><article class="project" id="aerial-straps"><div class="project-copy">
+<h2>Aerial Straps Pose Classifier</h2>
+<p>This project illustrates an ML project from conception to deployment: from data gathering and labeling to model versioning and deployment. It uses computer vision and machine learning to classify aerial straps poses. Features OpenCV, MediaPipe, Optuna, MLflow, fastAPI, Docker, and GCR.</p>
+<ul class="project-links">
+<li><a href="https://aerial-straps-classifier-n3pdpbqp5a-ue.a.run.app/" rel="noopener noreferrer" target="_blank">Live App deployed on Google Cloud Run</a></li>
+<li><a href="https://github.com/SloughJE/aerial_straps_classifier" rel="noopener noreferrer" target="_blank">GitHub Repository</a></li>
+</ul></div><div class="project-media"><a aria-label="Open project demonstration in new tab" href="/assets/blever_flever_crop.gif" rel="noopener noreferrer" target="_blank"><img alt="Aerial Straps Pose Classifier Thumbnail" class="project-straps" decoding="async" loading="lazy" src="/assets/blever_flever_crop.gif"/></a></div></article></div></main>
+<footer class="site-footer"><div class="wrap footer-inner"><span>© <span data-year="">2026</span> by JS Data Science Services</span><a href="/blog/">Blog</a><a href="https://www.linkedin.com/in/johneslough/" rel="noopener noreferrer" target="_blank">LinkedIn</a></div></footer>
+</body>
+</html>
+
