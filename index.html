@@ -1,40 +1,230 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>JS Data Science Services</title>
-<meta content="Independent data scientist with experience in applied machine learning, visualization and statistical analysis, and current interests in health research." name="description"/>
-<link href="/style.css" rel="stylesheet"/>
-<script defer="" src="/script.js"></script>
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-LE9LKYQRHE"></script>
-<script>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>JS Data Science Services</title>
+  <meta name="description" content="John Slough — data scientist with experience in applied machine learning, visualization and statistical analysis, and current interests in health research."/>
+  <link rel="stylesheet" href="/style.css"/>
+  <script defer src="/script.js"></script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LE9LKYQRHE"></script>
+  <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-LE9LKYQRHE');
   </script>
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-<nav aria-label="Main navigation" class="nav wrap">
-<a class="brand" href="/">JS Data Science Services</a>
-<button aria-controls="nav-links" aria-expanded="false" class="menu-toggle" type="button">Menu <span aria-hidden="true">☰</span></button>
-<div class="nav-links" id="nav-links"><a aria-current="page" href="/">Home</a><a href="/services/">Capabilities</a><a href="/portfolio/">Portfolio</a><a href="/about/">About</a><a href="/contact/">Contact</a></div>
-</nav>
-</header>
-<main class="wrap" id="main"><section class="hero"><div class="hero-copy"><h1>JS Data Science Services</h1><p class="hero-subtitle">Machine Learning ◆ Data Visualization ◆ Statistical Analysis</p><div class="actions"><a class="button primary" href="/contact/">Contact</a><a class="button secondary" href="/portfolio/">View portfolio <span aria-hidden="true">→</span></a></div></div><figure class="hero-art"><a aria-label="View outbreak chart at full size" class="hero-chart" href="/assets/outbreak-hero.png" rel="noopener noreferrer" target="_blank"><img alt="Arizona carbapenemase-producing organisms: weekly observed cases from January 2023 to May 2024, with a potential outbreak flagged above the model interval." decoding="async" fetchpriority="high" height="325" src="/assets/outbreak-hero.png" width="1615"/></a><figcaption><a href="/portfolio/#outbreak">Outbreak!</a> · Automated disease surveillance — Carbapenemase-producing organisms (CPO), Arizona</figcaption></figure></section><section aria-label="Introduction" class="home-intro"><p>I have over ten years of professional experience in data science, with a background in statistics and applied machine learning. My work has included predictive modeling, interactive data visualization, and the development and deployment of analytical tools across several industries.</p><p>My current interests lie in the application of machine learning, statistics, data visualization, and other data science methods to health-related data and research.</p></section>
-<section aria-label="Capabilities" class="section-block"><div class="home-services"><article class="home-service"><div class="service-media">
-<img alt="classification animation" class="ml-solutions" decoding="async" loading="lazy" src="/assets/animation_labels.gif"/>
-</div><div class="service-copy"><h2>Machine Learning</h2><h3>Predict. Classify. Detect. Forecast.</h3><p>I'm John Slough. I have over ten years of professional experience in data science, with a background in statistics and applied machine learning. My work has included predictive modeling, interactive data visualization, and the development and deployment of analytical tools across several industries.</p></div></article><article class="home-service"><div class="service-media">
-<img alt="data viz" class="dataviz-solutions" decoding="async" loading="lazy" src="/assets/UnHealth-Dash-short.gif"/>
-</div><div class="service-copy"><h2>Data Visualization and Reporting</h2><h3>Explore. Discover. Communicate.</h3><p>I develop interactive visualizations, dashboards and automated reports for exploring data and communicating analytical results to technical and non-technical audiences.</p></div></article></div><a class="text-link" href="/services/">All capabilities →</a></section>
-<section class="section-block"><div class="section-heading"><h2>Selected work</h2><a class="text-link" href="/portfolio/">View portfolio →</a></div><div class="featured-grid"><a class="featured-item" href="/portfolio/#outbreak"><img alt="Outbreak Thumbnail" class="project-outbreak" decoding="async" loading="lazy" src="/assets/outbreak-screengrab.gif"/><span>Outbreak! <span aria-hidden="true">↗</span></span></a><a class="featured-item" href="/portfolio/#nasa"><img alt="NASA Waterfall Chart" decoding="async" loading="lazy" src="/assets/nasa_chart.gif"/><span>NASA ATD-2 Machine Learning for Predicting Aircraft Landing Times <span aria-hidden="true">↗</span></span></a><a class="featured-item" href="/portfolio/#how-we-die"><img alt="How We Die Thumbnail" class="dataviz-solutions" decoding="async" loading="lazy" src="/assets/how-we-die.gif"/><span>How We Die <span aria-hidden="true">↗</span></span></a></div></section>
-<section class="contact-band"><div><h2>Have a project in mind?</h2><p>Get in touch to discuss it.</p></div><a class="button primary" href="/contact/">Contact</a></section>
-</main>
-<footer class="site-footer"><div class="wrap footer-inner"><span>© <span data-year="">2026</span> by JS Data Science Services</span><a href="https://www.linkedin.com/in/johneslough/" rel="noopener noreferrer" target="_blank">LinkedIn</a></div></footer>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="/">JS Data Science Services</a>
+
+      <button class="menu-toggle" type="button"
+              aria-controls="nav-links" aria-expanded="false">
+        Menu <span aria-hidden="true">☰</span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/services/">Capabilities</a>
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>JS Data Science Services</h1>
+
+        <p class="hero-subtitle">
+          Machine Learning ◆ Data Visualization ◆ Statistical Analysis
+        </p>
+
+        <div class="actions">
+          <a class="button primary" href="/contact/">Contact</a>
+          <a class="button secondary" href="/portfolio/">
+            View portfolio <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+        <a class="hero-chart"
+           href="/assets/outbreak-hero.png"
+           aria-label="View outbreak chart at full size"
+           target="_blank"
+           rel="noopener noreferrer">
+          <img
+            src="/assets/outbreak-hero.png"
+            alt="Arizona carbapenemase-producing organisms: weekly observed cases from January 2023 to May 2024, with a potential outbreak flagged above the model interval."
+            width="1615"
+            height="325"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </a>
+
+        <figcaption>
+          <a href="/portfolio/#outbreak">Outbreak!</a>
+          · Automated disease surveillance — Carbapenemase-producing organisms (CPO), Arizona
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Personal introduction -->
+    <section class="home-intro" aria-label="Introduction">
+      <p>
+        I'm John Slough. I have over ten years of professional experience in data science, with a background in statistics and applied machine learning. My work has included predictive modeling, interactive data visualization, and the development and deployment of analytical tools across several industries.
+      </p>
+
+      <p>
+        My current interests lie in the application of machine learning, statistics, data visualization, and other data science methods to health-related data and research.
+      </p>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section-block" aria-label="Capabilities">
+      <div class="home-services">
+
+        <!-- Machine Learning -->
+        <article class="home-service">
+          <div class="service-media">
+            <img
+              src="/assets/animation_labels.gif"
+              alt="Classification animation"
+              class="ml-solutions"
+              decoding="async"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="service-copy">
+            <h2>Machine Learning</h2>
+            <h3>Predict. Classify. Detect. Forecast.</h3>
+
+            <p>
+              My experience includes predictive modeling, time series forecasting, classification, anomaly detection and computer vision. I develop models and the code needed to evaluate, deploy and maintain them.
+            </p>
+          </div>
+        </article>
+
+        <!-- Data Visualization and Reporting -->
+        <article class="home-service">
+          <div class="service-media">
+            <img
+              src="/assets/UnHealth-Dash-short.gif"
+              alt="Interactive UnHealth Dashboard demonstration"
+              class="dataviz-solutions"
+              decoding="async"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="service-copy">
+            <h2>Data Visualization and Reporting</h2>
+            <h3>Explore. Discover. Communicate.</h3>
+
+            <p>
+              I develop interactive visualizations, dashboards and automated reports for exploring data and communicating analytical results to technical and non-technical audiences.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <a class="text-link" href="/services/">All capabilities →</a>
+    </section>
+
+    <!-- Selected work -->
+    <section class="section-block">
+      <div class="section-heading">
+        <h2>Selected work</h2>
+        <a class="text-link" href="/portfolio/">View portfolio →</a>
+      </div>
+
+      <div class="featured-grid">
+
+        <!-- Outbreak -->
+        <a class="featured-item" href="/portfolio/#outbreak">
+          <img
+            src="/assets/outbreak-screengrab.gif"
+            alt="Outbreak Thumbnail"
+            class="project-outbreak"
+            decoding="async"
+            loading="lazy"
+          />
+          <span>
+            Outbreak! <span aria-hidden="true">↗</span>
+          </span>
+        </a>
+
+        <!-- NASA ATD-2 -->
+        <a class="featured-item" href="/portfolio/#nasa">
+          <img
+            src="/assets/nasa_chart.gif"
+            alt="NASA Waterfall Chart"
+            decoding="async"
+            loading="lazy"
+          />
+          <span>
+            NASA ATD-2 Machine Learning for Predicting Aircraft Landing Times
+            <span aria-hidden="true">↗</span>
+          </span>
+        </a>
+
+        <!-- How We Die -->
+        <a class="featured-item" href="/portfolio/#how-we-die">
+          <img
+            src="/assets/how-we-die.gif"
+            alt="How We Die Thumbnail"
+            class="dataviz-solutions"
+            decoding="async"
+            loading="lazy"
+          />
+          <span>
+            How We Die <span aria-hidden="true">↗</span>
+          </span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-band">
+      <div>
+        <h2>Have a project in mind?</h2>
+        <p>Get in touch to discuss it.</p>
+      </div>
+
+      <a class="button primary" href="/contact/">Contact</a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span data-year="">2026</span> by JS Data Science Services</span>
+
+      <a href="https://www.linkedin.com/in/johneslough/"
+         target="_blank"
+         rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
 </body>
 </html>
-
