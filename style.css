@@ -34,6 +34,22 @@ img { display: block; max-width: 100%; height: auto; }
 .skip-link { position: absolute; z-index: 100; top: 0; left: 1rem; padding: .7rem; background: var(--surface); transform: translateY(-150%); }
 .skip-link:focus { transform: none; }
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
+/* Dark navigation bar */
+.site-header {
+  background: #292f30;
+  border-bottom: 1px solid #424a4b;
+}
+
+.site-header .brand,
+.site-header .nav-links a,
+.site-header .menu-toggle {
+  color: #f5f2eb;
+}
+
+.site-header .nav-links a:hover,
+.site-header .nav-links a[aria-current="page"] {
+  color: #ffffff;
+}
 .nav { display: flex; align-items: center; justify-content: space-between; min-height: 4.5rem; gap: 1.5rem; }
 .brand { font-size: clamp(1rem, 1.5vw, 1.25rem); font-weight: 700; letter-spacing: -.02em; white-space: nowrap; color: var(--ink); text-decoration: none; }
 .nav-links { display: flex; align-items: center; gap: clamp(.7rem, 2vw, 1.7rem); }
